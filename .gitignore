@@ -1,0 +1,24 @@
+# Build output (`go build` writes the binary to the repo root)
+/goTour
+*.exe
+*.test
+
+# Coverage profiles
+*.out
+coverage.*
+
+# Redis persistence files (created when redis-server runs from this directory)
+dump.rdb
+appendonlydir/
+
+# Local environment / secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Claude Code personal settings (shared .claude/settings.json stays tracked)
+.claude/settings.local.json
